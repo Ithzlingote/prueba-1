@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café de Especialidad: Un Viaje Sensorial</title>
+    <style>
+        :root {
+            color-scheme: light dark;
+            font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        body {
+            margin: 0;
+            background: linear-gradient(180deg, #f3ede2 0%, #efe2d0 50%, #d5c2a2 100%);
+            color: #2c2215;
+        }
+
+        header {
+            background-color: rgba(44, 34, 21, 0.85);
+            color: #f8f5ef;
+            padding: 2.5rem 1.5rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(2.3rem, 4vw, 3.2rem);
+            letter-spacing: 0.08em;
+        }
+
+        header p {
+            margin-top: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem 3rem;
+            background-color: rgba(255, 255, 255, 0.85);
+            box-shadow: 0 12px 30px rgba(44, 34, 21, 0.25);
+        }
+
+        section {
+            margin-bottom: 2.5rem;
+        }
+
+        h2 {
+            font-size: 1.9rem;
+            color: #4d341c;
+            border-bottom: 2px solid #d4a574;
+            padding-bottom: 0.4rem;
+        }
+
+        p {
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 8px 20px rgba(44, 34, 21, 0.18);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 25px rgba(44, 34, 21, 0.24);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            font-size: 1.4rem;
+            color: #50331b;
+        }
+
+        .timeline {
+            position: relative;
+            margin-left: 1rem;
+        }
+
+        .timeline::before {
+            content: "";
+            position: absolute;
+            left: 10px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #c28d4b;
+        }
+
+        .timeline-step {
+            position: relative;
+            margin-left: 2.5rem;
+            padding: 1rem 1.5rem;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            box-shadow: 0 6px 16px rgba(44, 34, 21, 0.16);
+            margin-bottom: 1.5rem;
+        }
+
+        .timeline-step::before {
+            content: "";
+            position: absolute;
+            left: -25px;
+            top: 1.2rem;
+            width: 12px;
+            height: 12px;
+            background-color: #4d341c;
+            border: 2px solid #f3ede2;
+            border-radius: 50%;
+        }
+
+        blockquote {
+            margin: 1.5rem 0;
+            padding: 1rem 1.5rem;
+            background-color: rgba(255, 255, 255, 0.8);
+            border-left: 5px solid #c28d4b;
+            font-style: italic;
+            color: #4d341c;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 1rem 2.5rem;
+            color: #3a2a18;
+            font-size: 0.95rem;
+        }
+
+        a {
+            color: #915b2d;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: linear-gradient(180deg, #1d140c 0%, #261b11 50%, #1f150c 100%);
+                color: #f1e7d8;
+            }
+
+            main {
+                background-color: rgba(32, 22, 13, 0.85);
+                box-shadow: 0 12px 35px rgba(0, 0, 0, 0.55);
+            }
+
+            h2 {
+                color: #f1e7d8;
+                border-bottom-color: #af7236;
+            }
+
+            .card,
+            .timeline-step,
+            blockquote {
+                background-color: rgba(28, 20, 12, 0.9);
+                color: #f3ede2;
+            }
+
+            .card h3,
+            blockquote {
+                color: #f3ede2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Café de Especialidad: Un Viaje Sensorial</h1>
+        <p>Descubre el origen, los sabores y la preparación detrás de una taza memorable.</p>
+    </header>
+
+    <main>
+        <section id="origen">
+            <h2>Origen y Cultivo</h2>
+            <p>El café de especialidad nace de fincas que cuidan cada detalle: desde la selección de variedades hasta la recolección manual de las cerezas. Zonas como Yirgacheffe en Etiopía o Huila en Colombia concentran microclimas únicos que aportan perfiles aromáticos inigualables. La altitud, la sombra natural y los suelos ricos en minerales permiten que el fruto madure lentamente y desarrolle una dulzura intrínseca.</p>
+        </section>
+
+        <section id="sabores">
+            <h2>Notas de Sabor</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Florales</h3>
+                    <p>Infusiones con notas a jazmín, lavanda o flor de azahar son comunes en cafés africanos lavados. Su aroma delicado y su acidez brillante los hacen ideales para métodos filtrados.</p>
+                </article>
+                <article class="card">
+                    <h3>Frutales</h3>
+                    <p>Variedades procesadas en seco resaltan sabores a frutos rojos, mango o piña. Suelen ofrecer un cuerpo jugoso y una sensación dulce persistente.</p>
+                </article>
+                <article class="card">
+                    <h3>Especiados</h3>
+                    <p>Cafés provenientes de Asia o América Central pueden recordar a cacao, canela, nuez moscada e incluso pimienta rosa. Son perfectos para espresso o bebidas con leche.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="preparacion">
+            <h2>Métodos de Preparación</h2>
+            <div class="timeline">
+                <div class="timeline-step">
+                    <h3>1. V60</h3>
+                    <p>Permite controlar el flujo del agua y resalta la claridad de los sabores. Recomendado para cafés ligeros con acidez cítrica.</p>
+                </div>
+                <div class="timeline-step">
+                    <h3>2. AeroPress</h3>
+                    <p>Su inmersión corta y su presión suave producen tazas balanceadas y consistentes. Ideal para experimentar con recetas.</p>
+                </div>
+                <div class="timeline-step">
+                    <h3>3. Prensa Francesa</h3>
+                    <p>Extrae aceites y aporta cuerpo sedoso. Funciona especialmente bien con tuestes medios y perfiles achocolatados.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="experiencia">
+            <h2>La Experiencia Completa</h2>
+            <p>Disfrutar un café de especialidad es una invitación a detener el tiempo. La preparación manual genera un ritual que involucra todos los sentidos: el aroma de la molienda, el sonido del agua al verterse y la textura en boca. Compartir una cata con amigos amplifica la experiencia y ayuda a descubrir matices que quizá pasarían desapercibidos en solitario.</p>
+            <blockquote>
+                “Una taza de café de especialidad es una postal de la finca que la produjo, un puente sensorial entre el productor y quien la disfruta.”
+            </blockquote>
+            <p>Si quieres seguir explorando, apoya a tostadores locales, participa en talleres de catación y experimenta con distintos orígenes cada mes. La diversidad del café es infinita y siempre hay una nueva taza lista para sorprenderte.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Creado con pasión cafetera. Encuentra más recursos en <a href="https://www.scaa.org" target="_blank" rel="noopener">Specialty Coffee Association</a>.</p>
+    </footer>
+</body>
+</html>
